@@ -1,5 +1,5 @@
 {
-  "generated": "2026-09-15",
+  "generated": "2027-01-01",
   "plants": {
     "Aglaonema": {
       "inStore": true,
@@ -18,11 +18,11 @@
     },
     "Begonia Maculata": {
       "inStore": true,
-      "onWebsite": true,
-      "websiteUrl": "begonia-maculata"
+      "onWebsite": false,
+      "websiteUrl": ""
     },
     "Begonia Rex": {
-      "inStore": true,
+      "inStore": false,
       "onWebsite": true,
       "websiteUrl": "begonia-rex"
     },
@@ -47,9 +47,9 @@
       "websiteUrl": "chinese-money-plant"
     },
     "Christmas Cactus": {
-      "inStore": false,
-      "onWebsite": false,
-      "websiteUrl": ""
+      "inStore": true,
+      "onWebsite": true,
+      "websiteUrl": "cactus-christmas"
     },
     "Dracaena": {
       "inStore": true,
@@ -62,7 +62,7 @@
       "websiteUrl": "fern-birds-nest"
     },
     "Fern - Boston": {
-      "inStore": true,
+      "inStore": false,
       "onWebsite": false,
       "websiteUrl": ""
     },
@@ -72,14 +72,14 @@
       "websiteUrl": "fern-lemon-button"
     },
     "Ferns": {
-      "inStore": false,
-      "onWebsite": false,
-      "websiteUrl": ""
+      "inStore": true,
+      "onWebsite": true,
+      "websiteUrl": "fern-silver-ribbon"
     },
     "Fiddle Leaf Fig": {
       "inStore": true,
       "onWebsite": true,
-      "websiteUrl": "fiddle-leaf-fig-standard"
+      "websiteUrl": "fiddle-leaf-fig-ficus"
     },
     "Jade": {
       "inStore": true,
@@ -99,7 +99,7 @@
     "Pothos Golden": {
       "inStore": true,
       "onWebsite": true,
-      "websiteUrl": "pothos-golden-hb"
+      "websiteUrl": "golden-pothos-hanging-basket"
     },
     "Pothos Marble Queen": {
       "inStore": true,
